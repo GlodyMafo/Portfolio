@@ -5,7 +5,7 @@ import About from "./components/sections/About";
 import Expertise from "./components/sections/Expertise";
 import Experience from "./components/sections/Experience";
 import Education from "./components/sections/Education";
-import VisualDesign from "./components/sections/VisualDesign";
+// import VisualDesign from "./components/sections/VisualDesign";
 import Contact from "./components/sections/Contact";
 import Footer from "./components/layout/Footer";
 
@@ -17,11 +17,11 @@ function App() {
       <main>
         <Hero />
         <Projects />
+        {/* <VisualDesign /> */}
         <About />
         <Expertise />
         <Experience />
-        <Education />
-        <VisualDesign />
+        <Education /> 
         <Contact />
         <Footer />
       </main>
