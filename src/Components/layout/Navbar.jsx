@@ -3,10 +3,12 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const navigation = [
-  { label: "Work", href: "#projects" },
+  { label: "Software Projects", href: "#projects" },
+  { label: "Design Projects", href: "#visual-design" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
+
 ];
 
 function Navbar() {
