@@ -1,5 +1,4 @@
-
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import projects from "../../data/projects";
 
 function Projects() {
@@ -7,13 +6,13 @@ function Projects() {
     <section
       id="projects"
       aria-labelledby="projects-title"
-      className="relative px-5 py-28 sm:px-8 sm:py-36 lg:px-12"
+      className="relative px-5 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section heading */}
-        <div className="mb-16 flex flex-col justify-between gap-6 border-b border-white/10 pb-8 sm:flex-row sm:items-end">
+        <div className="mb-12 flex flex-col justify-between gap-5 border-b border-white/10 pb-7 sm:mb-14 sm:flex-row sm:items-end">
           <div>
-            <p className="mb-4 text-[10px] font-medium uppercase tracking-[0.25em] text-steel">
+            <p className="mb-3 text-[10px] font-medium uppercase tracking-[0.25em] text-steel">
               01 / Selected work
             </p>
 
@@ -34,15 +33,15 @@ function Projects() {
         </div>
 
         {/* Featured project */}
-        <article className="group relative mb-24 overflow-hidden rounded-[1.75rem] border border-white/10 bg-graphite">
-          <div className="grid min-h-[440px] lg:grid-cols-[1fr_1fr]">
-            {/* Typographic visual — no fabricated screenshot */}
-            <div className="relative flex min-h-[280px] flex-col justify-between overflow-hidden border-b border-white/10 p-7 sm:p-10 lg:border-b-0 lg:border-r">
+        <article className="group relative mb-16 overflow-hidden rounded-[1.75rem] border border-white/10 bg-graphite sm:mb-20">
+          <div className="grid min-h-[400px] lg:grid-cols-[1fr_1fr]">
+            {/* Typographic visual */}
+            <div className="relative flex min-h-[260px] flex-col justify-between overflow-hidden border-b border-white/10 p-7 sm:p-9 lg:border-b-0 lg:border-r">
               <div className="absolute -right-20 -top-16 size-80 rounded-full border border-white/[0.06]" />
               <div className="absolute -right-8 -top-4 size-56 rounded-full border border-white/[0.06]" />
               <div className="absolute -bottom-24 -left-16 size-72 rounded-full bg-steel/[0.06] blur-3xl" />
 
-              <div className="relative flex items-center justify-between">
+              <div className="relative flex items-center justify-between gap-3">
                 <span className="text-[10px] uppercase tracking-[0.2em] text-silver">
                   Featured project / 01
                 </span>
@@ -53,7 +52,7 @@ function Projects() {
                 </span>
               </div>
 
-              <div className="relative py-12">
+              <div className="relative py-10 sm:py-12">
                 <p className="mb-3 text-[10px] uppercase tracking-[0.25em] text-steel">
                   A digital commerce experience
                 </p>
@@ -66,19 +65,19 @@ function Projects() {
                 </h3>
               </div>
 
-              <div className="relative flex items-center justify-between border-t border-white/10 pt-5">
+              <div className="relative flex items-center justify-between gap-3 border-t border-white/10 pt-5">
                 <span className="text-[9px] uppercase tracking-[0.18em] text-white/40">
                   E-commerce platform
                 </span>
-                <span className="text-[9px] uppercase tracking-[0.18em] text-white/40">
+                <span className="text-right text-[9px] uppercase tracking-[0.18em] text-white/40">
                   Ongoing development
                 </span>
               </div>
             </div>
 
             {/* Project description */}
-            <div className="flex flex-col justify-center p-7 sm:p-10 lg:p-12">
-              <p className="mb-5 text-[10px] font-medium uppercase tracking-[0.22em] text-steel">
+            <div className="flex flex-col justify-center p-7 sm:p-9 lg:p-11">
+              <p className="mb-4 text-[10px] font-medium uppercase tracking-[0.22em] text-steel">
                 Marketplace · Full-stack development
               </p>
 
@@ -86,13 +85,13 @@ function Projects() {
                 AT-MARKET
               </h3>
 
-              <p className="mt-6 max-w-lg text-sm leading-8 text-silver">
+              <p className="mt-5 max-w-lg text-sm leading-8 text-silver">
                 An ongoing e-commerce marketplace project focused on
                 connecting customers with products from local and
                 international sources through a unified shopping experience.
               </p>
 
-              <div className="mt-9">
+              <div className="mt-7">
                 <p className="mb-3 text-[9px] uppercase tracking-[0.2em] text-white/35">
                   Development focus
                 </p>
@@ -111,7 +110,7 @@ function Projects() {
                 </div>
               </div>
 
-              <div className="mt-10 flex items-center gap-3 border-t border-white/10 pt-6 text-xs text-silver">
+              <div className="mt-8 flex items-center gap-3 border-t border-white/10 pt-5 text-xs text-silver">
                 <span className="size-1.5 rounded-full bg-emerald-400" />
                 Currently in development
               </div>
@@ -120,7 +119,7 @@ function Projects() {
         </article>
 
         {/* Other projects */}
-        <div className="mb-8 flex items-end justify-between">
+        <div className="mb-7 flex items-end justify-between">
           <div>
             <p className="mb-2 text-[10px] uppercase tracking-[0.22em] text-steel">
               More explorations
@@ -139,7 +138,7 @@ function Projects() {
           {projects.map((project) => (
             <article
               key={project.id}
-              className="group grid gap-6 py-8 transition-colors duration-300 hover:bg-white/[0.015] sm:grid-cols-[72px_1fr_1.1fr_40px] sm:items-center sm:gap-8"
+              className="group grid gap-5 py-7 transition-colors duration-300 hover:bg-white/[0.015] sm:grid-cols-[72px_1fr_1.1fr_40px] sm:items-center sm:gap-8 sm:py-8"
             >
               <span className="text-xs tabular-nums text-white/30">
                 {project.number}
@@ -185,7 +184,7 @@ function Projects() {
           ))}
         </div>
 
-        <p className="mt-8 text-[10px] leading-6 text-white/35">
+        <p className="mt-7 text-[10px] leading-6 text-white/35">
           Project descriptions are intentionally concise. More technical
           details can be added as each project is documented.
         </p>

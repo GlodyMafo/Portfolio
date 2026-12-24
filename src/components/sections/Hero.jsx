@@ -11,7 +11,7 @@ function Hero() {
     <section
       id="home"
       aria-labelledby="hero-title"
-      className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-obsidian px-5 pb-12 pt-28 sm:px-8 sm:py-24 lg:px-18"
+      className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-obsidian px-5 pb-24 pt-28 sm:px-8 sm:py-24 lg:px-18"
     >
       {/* Mobile background portrait */}
       <div className="absolute inset-0 -z-10 md:hidden">
@@ -80,7 +80,6 @@ function Hero() {
 
           {/* Actions */}
           <div className="mt-8 flex w-full flex-col gap-3 min-[420px]:flex-row sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap">
-
             <a
               href="#projects"
               className="group inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-[#F1F0EC] px-6 py-3 text-xs font-semibold !text-[#090B0F] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-steel min-[420px]:w-auto"
@@ -112,7 +111,6 @@ function Hero() {
 
           {/* Social links */}
           <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-white/15 pt-6 sm:mt-14 md:border-white/[0.09]">
-
             <span className="mr-1 text-[9px] font-medium uppercase tracking-[0.2em] text-white/45 md:text-white/35">
               Find me on
             </span>
@@ -158,7 +156,6 @@ function Hero() {
 
           {/* Image */}
           <div className="relative aspect-[4/5] overflow-hidden rounded-[1.3rem] border border-white/10 bg-graphite sm:rounded-[1.6rem]">
-
             <img
               src="/images/profile/glody.png"
               alt="Portrait professionnel de Glody Mafo Kisanga"
@@ -172,7 +169,6 @@ function Hero() {
 
             {/* Portrait caption */}
             <div className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-3 p-4 sm:flex-row sm:items-end sm:justify-between sm:p-6 lg:p-7">
-
               <div>
                 <p className="text-[9px] font-medium uppercase tracking-[0.22em] text-white/55">
                   Based in Lubumbashi, DRC
@@ -191,7 +187,6 @@ function Hero() {
 
           {/* Floating detail */}
           <div className="absolute -bottom-7 -left-5 hidden items-center gap-3 rounded-2xl border border-white/10 bg-[#171c23]/90 p-4 shadow-2xl backdrop-blur-2xl sm:flex lg:-left-12">
-
             <div className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.05]">
               <span className="font-display text-sm font-bold tracking-tight text-steel">
                 GM
@@ -211,14 +206,21 @@ function Hero() {
         </div>
       </div>
 
-      {/* Bottom page indicator */}
-      <div className="pointer-events-none absolute bottom-7 right-8 hidden items-center gap-3 xl:flex">
-        <span className="text-[9px] uppercase tracking-[0.2em] text-white/30">
+      {/* Centered scroll indicator */}
+      <a
+        href="#projects"
+        aria-label="Scroll down to discover my projects"
+        className="group absolute bottom-1 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-3 text-white/45 transition-colors duration-300 hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-steel"
+      >
+        <span className="whitespace-nowrap text-[9px] font-medium uppercase tracking-[0.22em] pb-2">
           Scroll to discover
         </span>
 
-        <span className="h-px w-10 bg-white/20" />
-      </div>
+        {/* Animated mouse */}
+        <span className="relative flex h-10 w-[25px] items-start justify-center rounded-[13px] border border-white/45 transition-colors duration-300 group-hover:border-white/80">
+          <span className="mt-[8px] h-[9px] w-[3px] rounded-full bg-white/70 motion-safe:animate-bounce motion-reduce:animate-none" />
+        </span>
+      </a>
     </section>
   );
 }
