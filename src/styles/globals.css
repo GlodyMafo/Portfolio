@@ -1,4 +1,3 @@
-
 @import "tailwindcss";
 
 /* =========================================
@@ -48,6 +47,7 @@ html {
   min-width: 320px;
   scroll-behavior: smooth;
   background: var(--page-background);
+  overflow-x: clip;
 }
 
 body {
@@ -61,12 +61,15 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.6;
+
+  overflow-x: clip;
 }
 
 body,
 button,
 input,
-textarea {
+textarea,
+select {
   font-family: var(--font-sans);
 }
 
@@ -75,23 +78,33 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+button {
+  color: inherit;
+}
+
 a {
   color: inherit;
   text-decoration: none;
 }
 
-button {
-  color: inherit;
-}
-
 img,
 svg {
   display: block;
+  max-width: 100%;
 }
 
 img {
-  max-width: 100%;
   height: auto;
+}
+
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+textarea {
+  resize: vertical;
 }
 
 ::selection {
@@ -120,57 +133,6 @@ img {
 }
 
 /* =========================================
-   LIQUID GLASS EFFECT
-========================================= */
-
-.water-navbar {
-  isolation: isolate;
-  overflow: hidden;
-  transform: translateZ(0);
-}
-
-.water-navbar-active {
-  -webkit-backdrop-filter: blur(24px) saturate(190%);
-  backdrop-filter: blur(24px) saturate(190%);
-}
-
-.water-shine {
-  background:
-    linear-gradient(
-      115deg,
-      transparent 10%,
-      rgba(255, 255, 255, 0.04) 25%,
-      rgba(255, 255, 255, 0.13) 42%,
-      transparent 58%
-    );
-
-  background-size: 200% 100%;
-  animation: water-reflection 6s ease-in-out infinite;
-  opacity: 0.9;
-}
-
-@keyframes water-reflection {
-  0%, 100% {
-    background-position: 100% 0;
-  }
-
-  50% {
-    background-position: 0% 0;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .water-shine {
-    animation: none;
-  }
-
-  .water-navbar {
-    transition: none !important;
-  }
-}
-
-
-/* =========================================
    LIQUID GLASS NAVBAR
 ========================================= */
 
@@ -192,8 +154,7 @@ img {
 
   border: 1px solid rgba(255, 255, 255, 0.09);
 
-  box-shadow:
-    0 12px 40px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
 
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -214,16 +175,14 @@ img {
   -webkit-backdrop-filter: blur(24px) saturate(135%);
 }
 
-/* Very subtle glass reflection */
+/* Reflection */
 
 .water-navbar-reflection {
   position: absolute;
   inset: 0;
-
   z-index: 0;
 
   pointer-events: none;
-
   border-radius: inherit;
 
   opacity: 0;
@@ -245,11 +204,57 @@ img {
   opacity: 1;
 }
 
-/* Accessibility */
+/* =========================================
+   WATER SHINE
+========================================= */
+
+.water-shine {
+  background:
+    linear-gradient(
+      115deg,
+      transparent 10%,
+      rgba(255, 255, 255, 0.04) 25%,
+      rgba(255, 255, 255, 0.13) 42%,
+      transparent 58%
+    );
+
+  background-size: 200% 100%;
+  animation: water-reflection 6s ease-in-out infinite;
+  opacity: 0.9;
+}
+
+@keyframes water-reflection {
+  0%,
+  100% {
+    background-position: 100% 0;
+  }
+
+  50% {
+    background-position: 0% 0;
+  }
+}
+
+/* =========================================
+   RESPONSIVE & MOTION
+========================================= */
+
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+  }
+
+  .water-navbar {
+    transition-duration: 400ms;
+  }
+}
 
 @media (prefers-reduced-motion: reduce) {
+  .water-shine {
+    animation: none;
+  }
+
   .water-navbar,
   .water-navbar-reflection {
-    transition: none;
+    transition: none !important;
   }
 }
