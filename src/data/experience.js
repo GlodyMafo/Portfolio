@@ -22,7 +22,7 @@ const experiences = [
   },
   {
     id: "freelance-design",
-    period: "Jul 2018 — Present",
+    period: "Jul 2019 — Present",
     company: "Independent",
     role: "Freelance Graphic Designer",
     location: "Freelance",
