@@ -24,7 +24,7 @@ function Footer() {
 
   return (
     <footer className="border-t border-white/10 px-5 py-8 sm:px-8 lg:px-12">
-      <div className="mx-auto flex max-w-7xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto flex max-w-7xl flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
         <a
           href="#home"
           className="text-sm font-semibold tracking-[-0.04em] text-[#F1F0EC]"
