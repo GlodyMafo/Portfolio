@@ -2,8 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const navigation = [
-  { label: "Software Projects", href: "#projects" },
-  { label: "Design Projects", href: "#visual-design" },
+  { label: "Work", href: "#projects" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },

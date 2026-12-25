@@ -212,7 +212,7 @@ function Hero() {
         aria-label="Scroll down to discover my projects"
         className="group absolute bottom-1 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-3 text-white/45 transition-colors duration-300 hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-steel"
       >
-        <span className="whitespace-nowrap text-[9px] font-medium uppercase tracking-[0.22em] pb-2">
+        <span className="whitespace-nowrap text-[9px] font-medium uppercase tracking-[0.22em] pb-4">
           Scroll to discover
         </span>
 

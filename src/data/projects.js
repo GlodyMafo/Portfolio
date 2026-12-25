@@ -1,8 +1,7 @@
-
 const projects = [
   {
     id: "cmb-menuiserie",
-    number: "01",
+    number: "02",
     name: "CMB Menuiserie",
     category: "Business website",
     description:
@@ -10,10 +9,12 @@ const projects = [
     image: "/images/projects/cmb-menuiserie/cmbsite.png",
     imageAlt: "Aperçu du site web CMB Menuiserie",
     year: "2024",
+    demoUrl: "",
+    githubUrl: "",
   },
   {
     id: "josephine-converter",
-    number: "02",
+    number: "03",
     name: "Josephine Files Converter",
     category: "Web application",
     description:
@@ -21,10 +22,12 @@ const projects = [
     image: "/images/projects/josephine-converter/jfsconv.png",
     imageAlt: "Aperçu de Josephine Files Converter",
     year: "2024",
+    demoUrl: "",
+    githubUrl: "",
   },
   {
     id: "gari-exposition",
-    number: "03",
+    number: "04",
     name: "GaRi Exposition",
     category: "Digital experience",
     description:
@@ -32,10 +35,12 @@ const projects = [
     image: "/images/projects/gari-exposition/CarExpo.png",
     imageAlt: "Aperçu de GaRi Exposition",
     year: "2024",
+    demoUrl: "",
+    githubUrl: "",
   },
   {
     id: "contact-book",
-    number: "04",
+    number: "05",
     name: "Contact Book",
     category: "Web application",
     description:
@@ -43,6 +48,8 @@ const projects = [
     image: "/images/projects/contact-book/contactBook.png",
     imageAlt: "Aperçu de Contact Book",
     year: "2024",
+    demoUrl: "",
+    githubUrl: "",
   },
 ];
 
