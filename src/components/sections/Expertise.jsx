@@ -1,13 +1,119 @@
 
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Code2 } from "lucide-react";
+import { FaCss3 } from "react-icons/fa";
+import * as SimpleIcons from "react-icons/si";
+
 import skillGroups from "../../data/skills";
+
+const skillIcons = {
+  // Frontend
+  html5: "SiHtml5",
+  css3: "FaCss3",
+  javascript: "SiJavascript",
+  typescript: "SiTypescript",
+  react: "SiReact",
+  nextjs: "SiNextdotjs",
+  tailwindcss: "SiTailwindcss",
+  bootstrap: "SiBootstrap",
+
+  // Backend
+  nodejs: "SiNodedotjs",
+  expressjs: "SiExpress",
+  python: "SiPython",
+  csharp: "SiCsharp",
+
+  // Databases
+  postgresql: "SiPostgresql",
+  mysql: "SiMysql",
+  mongodb: "SiMongodb",
+  prisma: "SiPrisma",
+
+  // Development tools
+  git: "SiGit",
+  github: "SiGithub",
+
+  // Project management
+  jira: "SiJira",
+  trello: "SiTrello",
+  notion: "SiNotion",
+  microsoftteams: "SiMicrosoftteams",
+
+  // Design and CMS
+  figma: "SiFigma",
+  wordpress: "SiWordpress",
+};
+
+const skillColors = {
+  html5: "#E34F26",
+  css3: "#1572B6",
+  javascript: "#F7DF1E",
+  typescript: "#3178C6",
+  react: "#61DAFB",
+  nextjs: "#FFFFFF",
+  tailwindcss: "#06B6D4",
+  bootstrap: "#7952B3",
+
+  nodejs: "#5FA04E",
+  expressjs: "#FFFFFF",
+  python: "#3776AB",
+  csharp: "#9B4F96",
+
+  postgresql: "#4169E1",
+  mysql: "#4479A1",
+  mongodb: "#47A248",
+  prisma: "#5A67D8",
+
+  git: "#F05032",
+  github: "#FFFFFF",
+
+  jira: "#2684FF",
+  trello: "#0052CC",
+  notion: "#FFFFFF",
+  microsoftteams: "#6264A7",
+
+  figma: "#F24E1E",
+  wordpress: "#21759B",
+};
+
+function normalizeSkill(skill) {
+  return skill
+    .toLowerCase()
+    .trim()
+    .replace(/[.\s#-]/g, "");
+}
+
+function SkillIcon({ skill }) {
+  const normalizedSkill = normalizeSkill(skill);
+  const iconName = skillIcons[normalizedSkill];
+
+  let Icon = Code2;
+
+  if (iconName === "FaCss3") {
+    Icon = FaCss3;
+  } else if (iconName && SimpleIcons[iconName]) {
+    Icon = SimpleIcons[iconName];
+  }
+
+  const color = skillColors[normalizedSkill] || "currentColor";
+
+  return (
+    <Icon
+      size={15}
+      aria-hidden="true"
+      style={{
+        color,
+        flexShrink: 0,
+      }}
+    />
+  );
+}
 
 function Expertise() {
   return (
     <section
       id="expertise"
       aria-labelledby="expertise-title"
-      className="relative px-5 py-28 sm:px-8 sm:py-36 lg:px-12"
+    className="relative px-5 pt-12 pb-24 sm:px-8 sm:pt-16 sm:pb-28 lg:px-12 lg:pt-0 lg:pb-0"
     >
       <div className="mx-auto max-w-7xl">
         {/* Heading */}
@@ -23,7 +129,9 @@ function Expertise() {
             >
               Tools for
               <br />
-              <span className="text-white/40">meaningful work.</span>
+              <span className="text-white/40">
+                meaningful work.
+              </span>
             </h2>
           </div>
 
@@ -58,8 +166,9 @@ function Expertise() {
                 {group.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="inline-flex min-h-9 items-center rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-[11px] text-silver transition-colors duration-300 hover:border-steel/40 hover:text-ivory"
+                    className="inline-flex min-h-9 items-center gap-2 rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-[11px] text-silver transition-colors duration-300 hover:border-steel/40 hover:text-ivory"
                   >
+                    <SkillIcon skill={skill} />
                     {skill}
                   </span>
                 ))}
@@ -79,6 +188,7 @@ function Expertise() {
             className="group inline-flex items-center gap-2 text-xs font-medium text-ivory transition-colors hover:text-steel"
           >
             Explore selected projects
+
             <ArrowUpRight
               size={15}
               className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
