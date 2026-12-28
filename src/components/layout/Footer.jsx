@@ -34,7 +34,15 @@ function Footer() {
             className="group flex w-fit items-center gap-3"
           >
             <span className="font-display text-xl font-semibold tracking-[-0.07em] text-[#F1F0EC] transition-colors duration-300 group-hover:text-white">
-              <img src="src/favicon.png" alt="" className="w-10" />
+
+              <img
+                src="/favicon.png"
+                alt="Glody Mafo"
+                className="w-12 h-12 object-contain"
+                width="48"
+                height="48"
+              />
+
             </span>
 
             <span className="h-6 w-px bg-white/10" />

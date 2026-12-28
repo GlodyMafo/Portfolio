@@ -141,10 +141,9 @@ function Navbar() {
     text-[11px] lg:text-xs
     font-medium tracking-wide
     transition-colors duration-300
-    ${
-      activeLink === href
-        ? "!text-[#7898BC]"
-        : "text-[#A3AAB4] hover:!text-[#7898BC]"
+    ${activeLink === href
+      ? "!text-[#7898BC]"
+      : "text-[#A3AAB4] hover:!text-[#7898BC]"
     }
   `;
 
@@ -153,10 +152,9 @@ function Navbar() {
     rounded-xl px-4 py-3 text-sm
     transition-colors duration-300
     hover:bg-white/[0.05]
-    ${
-      activeLink === href
-        ? "!text-[#7898BC] bg-white/[0.04]"
-        : "text-[#A3AAB4] hover:!text-[#7898BC]"
+    ${activeLink === href
+      ? "!text-[#7898BC] bg-white/[0.04]"
+      : "text-[#A3AAB4] hover:!text-[#7898BC]"
     }
   `;
 
@@ -164,17 +162,15 @@ function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-3 sm:px-6 sm:pt-4">
       <nav
         aria-label="Main navigation"
-        className={`water-navbar relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl px-4 py-3 sm:px-7 ${
-          scrolled
+        className={`water-navbar relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl px-4 py-3 sm:px-7 ${scrolled
             ? "water-navbar-active"
             : "water-navbar-idle"
-        }`}
+          }`}
       >
         {/* Glass reflection */}
         <span
-          className={`water-navbar-reflection ${
-            scrolled ? "water-reflection-visible" : ""
-          }`}
+          className={`water-navbar-reflection ${scrolled ? "water-reflection-visible" : ""
+            }`}
           aria-hidden="true"
         />
 
@@ -189,7 +185,13 @@ function Navbar() {
           className="group relative z-10 flex shrink-0 items-center gap-3"
         >
           <span className="font-display text-xl font-extrabold tracking-[-0.09em] text-ivory">
-            <img src="src/favicon.png" alt="" className="w-12" />
+            <img
+              src="/favicon.png"
+              alt="Glody Mafo"
+              className="w-12 h-12 object-contain"
+              width="48"
+              height="48"
+            />
           </span>
 
           <span className="hidden border-l border-white/15 pl-3 text-[10px] font-medium uppercase leading-tight tracking-[0.16em] text-silver sm:block">
@@ -225,11 +227,10 @@ function Navbar() {
           aria-current={
             activeLink === "#contact" ? "location" : undefined
           }
-          className={`group relative z-10 hidden shrink-0 items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-xs font-medium transition-all duration-300 hover:border-white/35 hover:bg-white/[0.06] md:inline-flex ${
-            activeLink === "#contact"
+          className={`group relative z-10 hidden shrink-0 items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-xs font-medium transition-all duration-300 hover:border-white/35 hover:bg-white/[0.06] md:inline-flex ${activeLink === "#contact"
               ? "!text-[#7898BC]"
               : "text-ivory"
-          }`}
+            }`}
         >
           Let's talk
 
@@ -262,11 +263,10 @@ function Navbar() {
       <div
         id="mobile-navigation"
         aria-hidden={!menuOpen}
-        className={`mx-auto mt-2 max-w-6xl overflow-y-auto overscroll-contain rounded-2xl border border-white/[0.09] bg-[#11151bf2] shadow-2xl backdrop-blur-2xl transition-all duration-300 md:hidden ${
-          menuOpen
+        className={`mx-auto mt-2 max-w-6xl overflow-y-auto overscroll-contain rounded-2xl border border-white/[0.09] bg-[#11151bf2] shadow-2xl backdrop-blur-2xl transition-all duration-300 md:hidden ${menuOpen
             ? "max-h-[80vh] translate-y-0 opacity-100"
             : "pointer-events-none max-h-0 -translate-y-2 border-transparent opacity-0"
-        }`}
+          }`}
       >
         <div className="flex flex-col gap-1 p-3">
           {navigation.map((item, index) => (
@@ -297,11 +297,10 @@ function Navbar() {
             aria-current={
               activeLink === "#contact" ? "location" : undefined
             }
-            className={`mt-2 flex min-h-12 items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition-colors duration-300 hover:bg-white/[0.1] ${
-              activeLink === "#contact"
+            className={`mt-2 flex min-h-12 items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition-colors duration-300 hover:bg-white/[0.1] ${activeLink === "#contact"
                 ? "!text-[#7898BC] bg-white/[0.1]"
                 : "bg-white/[0.06] text-ivory hover:!text-[#7898BC]"
-            }`}
+              }`}
           >
             Let's talk
 
