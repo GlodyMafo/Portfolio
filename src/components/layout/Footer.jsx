@@ -34,7 +34,7 @@ function Footer() {
             className="group flex w-fit items-center gap-3"
           >
             <span className="font-display text-xl font-semibold tracking-[-0.07em] text-[#F1F0EC] transition-colors duration-300 group-hover:text-white">
-              GM<span className="text-[#7898BC]">.</span>
+              <img src="src/favicon.png" alt="" className="w-10" />
             </span>
 
             <span className="h-6 w-px bg-white/10" />

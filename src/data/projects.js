@@ -106,9 +106,9 @@ const projects = [
     presentation: "case-study",
 
     // Add the logo path manually when available.
-    logo: "",
+    logo: "/images/projects/josephine-converter/logo.png",
 
-    image: "/images/projects/josephine-converter/jfsconv.png",
+    image: "/images/projects/josephine-converter/jfconv.png",
     imageAlt: "Josephine Files Converter application",
 
     demoUrl: "https://josephinefc.onrender.com",

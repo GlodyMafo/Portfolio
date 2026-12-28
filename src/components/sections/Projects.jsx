@@ -93,7 +93,7 @@ function ProjectLogo({ project, size = "large" }) {
           src={project.logo}
           alt={`${project.name} logo`}
           onError={() => setImageFailed(true)}
-          className="h-full w-full object-contain"
+          className="h-full w-full object-contain rounded-xl"
           loading="lazy"
           decoding="async"
         />
@@ -177,7 +177,7 @@ function ProjectMotionVisual({ project }) {
         { label: "Conversion", value: "Process format", width: "w-[88%]" },
         { label: "Downloads", value: "Ready to export", width: "w-[68%]" },
       ],
-      accent: "bg-violet-400",
+      accent: "bg-[#E98D52]",
     },
     "gari-exposition": {
       eyebrow: "Digital experience",
@@ -1493,7 +1493,7 @@ function Projects() {
                           {project.description}
                         </span>
 
-                        <span className="relative block aspect-[16/10] overflow-hidden rounded-xl border border-white/10 bg-[#0d1015]">
+                        <span className="relative block aspect-[20/11] overflow-hidden rounded-xl border border-white/10 bg-[#0d1015]">
                           {project.image ? (
                             <img
                               src={project.image}

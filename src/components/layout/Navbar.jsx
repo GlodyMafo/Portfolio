@@ -189,7 +189,7 @@ function Navbar() {
           className="group relative z-10 flex shrink-0 items-center gap-3"
         >
           <span className="font-display text-xl font-extrabold tracking-[-0.09em] text-ivory">
-            GM<span className="text-steel">.</span>
+            <img src="src/favicon.png" alt="" className="w-12" />
           </span>
 
           <span className="hidden border-l border-white/15 pl-3 text-[10px] font-medium uppercase leading-tight tracking-[0.16em] text-silver sm:block">
